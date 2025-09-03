@@ -9,7 +9,9 @@ const ApiTest = () => {
   const testApi = async () => {
     setIsLoading(true);
     try {
-      const response = await fetch('http://localhost:5000/api/v1/comparison/test');
+      const response = await fetch(
+        "https://backend-wisebuy.onrender.com/api/v1/comparison/test"
+      );
       const data = await response.json();
       setTestResult(JSON.stringify(data, null, 2));
     } catch (error) {
@@ -21,17 +23,20 @@ const ApiTest = () => {
   const testComparison = async () => {
     setIsLoading(true);
     try {
-      const response = await fetch('http://localhost:5000/api/v1/comparison/compare', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          product1: 'iPhone 15',
-          product2: 'Samsung Galaxy S24',
-          useDummyData: true
-        })
-      });
+      const response = await fetch(
+        "https://backend-wisebuy.onrender.com/api/v1/comparison/compare",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            product1: "iPhone 15",
+            product2: "Samsung Galaxy S24",
+            useDummyData: true,
+          }),
+        }
+      );
       const data = await response.json();
       setTestResult(JSON.stringify(data, null, 2));
     } catch (error) {

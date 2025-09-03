@@ -361,7 +361,7 @@ const dummyData = {
 // constants/api.js
 import axios from "axios";
 
-const BASE_URL = "http://localhost:5000"; // or your deployed API
+const BASE_URL = "https://backend-wisebuy.onrender.com"; // or your deployed API
 const CACHE_KEY = "trending-products-cache";
 const EXPIRY_HOURS = 8;
 
